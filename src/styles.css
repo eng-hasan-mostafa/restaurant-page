@@ -1,0 +1,58 @@
+/* General layout */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 50px 1fr;
+    min-height: 100vh;
+    background-image: url(./home-bg.jpg);
+    background-size: cover;
+}
+
+/* Main layout */
+#content {
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: max-content;
+    grid-template-rows: max-content;
+    justify-content: center;
+    align-content:center;
+}
+
+.intro {
+    font-size: 25px;
+    width: 500px;
+}
+
+.intro span {
+    color : #5e0909;
+    font-weight: bolder;
+}
+
+/* Header layout */
+header {
+    display: grid;
+    justify-content: center;
+    align-items: end;
+}
+
+nav {
+    width: max-content;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 15px;
+}
+
+nav button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+
+nav button:hover {
+    box-shadow: 5px 5px 5px #000000;
+    cursor: pointer;
+}
