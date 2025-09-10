@@ -12,6 +12,11 @@ body {
     background-size: cover;
 }
 
+.selected-tab {
+    color: #ffffff;
+    background-color: #5e0909;
+}
+
 /* Main layout */
 #content {
     color: #ffffff;
@@ -20,39 +25,66 @@ body {
     grid-template-rows: max-content;
     justify-content: center;
     align-content:center;
-}
+}    
 
 .intro {
     font-size: 25px;
     width: 500px;
-}
+}    
 
 .intro span {
     color : #5e0909;
     font-weight: bolder;
-}
+}    
 
 /* Header layout */
 header {
     display: grid;
     justify-content: center;
     align-items: end;
-}
+}    
 
 nav {
     width: max-content;
     display: grid;
     grid-auto-flow: column;
     gap: 15px;
-}
+}    
 
 nav button {
     border: none;
     border-radius: 10px;
     padding: 10px 15px;
-}
+}    
 
 nav button:hover {
     box-shadow: 5px 5px 5px #000000;
     cursor: pointer;
+}    
+
+/* Menu layout */
+.menu-heading {
+    width: max-content;
+    justify-self: center;
+}
+
+.menu-content {
+    display: grid;
+    gap: 10px;
+}
+.category {
+    background-color: #5e0909;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    gap: 5px;
+}
+
+.category h2 {
+    justify-self: center;
+    color: goldenrod;
+}
+
+.category-content .plate {
+    margin: 5px 0px;
 }
